@@ -1,1 +1,4 @@
 Mosquito_dataset/
+train_dataset/
+validation_dataset/
+mosquito_model.h5
